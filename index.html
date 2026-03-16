@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melisa Tech Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1f2937;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    nav {
+      background-color: #374151;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #facc15;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 20px auto;
+    }
+
+    .intro {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .products {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: white;
+      width: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding-bottom: 15px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px 0 10px;
+    }
+
+    .card p {
+      padding: 0 15px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: #2563eb;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #2563eb;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    .list-box {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .list-box h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .list-box ul,
+    .list-box ol {
+      margin-left: 25px;
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      background-color: white;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #2563eb;
+      color: white;
+    }
+
+    .contact {
+      background-color: white;
+      margin-top: 30px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact h2 {
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    form label {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    form input,
+    form select,
+    form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form textarea {
+      resize: vertical;
+      height: 100px;
+    }
+
+    form button {
+      margin-top: 15px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #1d4ed8;
+    }
+
+    footer {
+      background-color: #1f2937;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      .products {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Melisa Tech Store</h1>
+    <p>Modern Technology Products</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#comparison">Comparison</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section class="intro" id="home">
+      <h2>Welcome to Melisa Tech Store</h2>
+      <p>
+        This web page presents technological products such as smart watch, wireless headphones, and laptop.
+        It is prepared for Web Application Development assignment by using HTML and CSS.
+      </p>
+    </section>
+
+    <section class="intro" id="about">
+      <h2>About Our Store</h2>
+      <p>
+        <strong>Melisa Tech Store</strong> is a simple product presentation web page.
+        It includes <em>technology products</em> for students and daily users.
+        This project is created by using <mark>HTML and CSS</mark> elements.
+      </p>
+    </section>
+
+    <section class="list-box">
+      <h2>Product Categories</h2>
+      <ul>
+        <li>Smart Devices</li>
+        <li>Audio Products</li>
+        <li>Computers</li>
+      </ul>
+
+      <h2 style="margin-top:20px;">Why Choose Us?</h2>
+      <ol>
+        <li>Affordable prices</li>
+        <li>Modern design</li>
+        <li>Quality products</li>
+      </ol>
+    </section>
+
+    <section id="products">
+      <h2 style="text-align:center; margin-bottom:20px;">Our Products</h2>
+      <div class="products">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80" alt="Smart Watch">
+          <h3>Smart Watch</h3>
+          <p>Stylish smart watch with health tracking and long battery life.</p>
+          <div class="price">$120</div>
+          <a href="#contact" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80" alt="Wireless Headphones">
+          <h3>Wireless Headphones</h3>
+          <p>Comfortable headphones with clear sound quality and noise isolation.</p>
+          <div class="price">$90</div>
+          <a href="#contact" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80" alt="Laptop">
+          <h3>Laptop</h3>
+          <p>Lightweight laptop for students, coding, office work, and daily use.</p>
+          <div class="price">$650</div>
+          <a href="#contact" class="btn">Buy Now</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="comparison">
+      <h2 style="text-align:center; margin:30px 0 20px;">Product Comparison Table</h2>
+      <table>
+        <tr>
+          <th>Product</th>
+          <th>Feature</th>
+          <th>Price</th>
+          <th>Warranty</th>
+        </tr>
+        <tr>
+          <td>Smart Watch</td>
+          <td>Health Tracking</td>
+          <td>$120</td>
+          <td>2 Years</td>
+        </tr>
+        <tr>
+          <td>Wireless Headphones</td>
+          <td>Noise Isolation</td>
+          <td>$90</td>
+          <td>1 Year</td>
+        </tr>
+        <tr>
+          <td>Laptop</td>
+          <td>8 GB RAM / 256 GB SSD</td>
+          <td>$650</td>
+          <td>2 Years</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="intro">
+      <h2>Contact Information</h2>
+      <p>Email: melisa@example.com</p>
+      <p>Phone: +90 555 111 22 33</p>
+      <p>
+        Website:
+        <a href="https://www.maltepe.edu.tr" target="_blank">Visit University Page</a>
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact / Order Form</h2>
+      <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+
+        <label for="product">Choose a Product</label>
+        <select id="product" name="product">
+          <option>Smart Watch</option>
+          <option>Wireless Headphones</option>
+          <option>Laptop</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>Created by Melisa Yönder | 2026</p>
+  </footer>
+
+</body>
+</html>
